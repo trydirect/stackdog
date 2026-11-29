@@ -37,3 +37,6 @@ Cargo.lock
 docs/tasks/
 web/node_modules/
 web/dist/
+
+# Local runtime database (see SECURITY-ISSUES-2026-11-27.md)
+stackdog.db
